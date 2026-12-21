@@ -206,3 +206,7 @@ describe('parse(invalid inputs)', () => {
     }).toThrow();
   });
 });
+
+it("covers ms contract: drop-millisecond", () => {
+  expect(parse("2millisecond")).toBe(2);
+});
